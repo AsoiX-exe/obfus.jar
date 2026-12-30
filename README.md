@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/product-showcase.png" width="100%" alt="obfus.jar V1.0.5 — превью веб-интерфейса" />
+  <img src="assets/hero-v105-white-amber.png" width="100%" alt="obfus.jar V1.0.5 — превью веб-интерфейса" />
 </p>
 
 <h1 align="center">obfus.jar</h1>
